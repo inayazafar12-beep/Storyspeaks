@@ -1,0 +1,5 @@
+{
+  "name": "StorySpark: Kids Story Generator",
+  "description": "A vibrant, AI-powered story generator for kids. Choose a category and language to spark imagination with magical tales.",
+  "requestFramePermissions": ["microphone"]
+}
